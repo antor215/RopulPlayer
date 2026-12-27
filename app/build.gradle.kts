@@ -19,3 +19,14 @@ android {
 dependencies {
     implementation("org.videolan.android:libvlc-all:3.7.8")
 }
+
+android {
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+kotlin {
+    jvmToolchain(17)
+}
